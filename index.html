@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pure Essence | Cosméticos Veganos & Minerais</title>
+    <!-- Fontes Premium: Playfair Display para títulos, Inter para textos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Ícones Phosphor para um visual mais limpo -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Ícones Decorativos de Fundo Animados -->
+    <i class="ph ph-sparkle deco-icon deco-1"></i>
+    <i class="ph ph-flower-lotus deco-icon deco-2"></i>
+    <i class="ph ph-drop deco-icon deco-3"></i>
+    <i class="ph ph-leaf deco-icon deco-4"></i>
+    <i class="ph ph-star deco-icon deco-5"></i>
+    <i class="ph ph-magic-wand deco-icon deco-6"></i>
+
+    <!-- Header Glassmorphism -->
+    <header>
+        <a href="#" class="logo">Pure Essence</a>
+        <div class="header-actions">
+            <button class="cart-btn" onclick="toggleCart()" aria-label="Abrir Carrinho">
+                <i class="ph ph-handbag"></i>
+                <span class="cart-badge" id="cart-count">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>A Beleza na Sua Essência Mais Pura.</h1>
+            <p>Descubra nossa linha de cosméticos elaborada com minerais preciosos e ativos botânicos. Elegância que
+                respeita a natureza e a sua pele.</p>
+            <div class="hero-features">
+                <div class="feature-item"><i class="ph ph-leaf"></i> 100% Vegano</div>
+                <div class="feature-item"><i class="ph ph-paw-print"></i> Cruelty-Free</div>
+                <div class="feature-item"><i class="ph ph-drop"></i> Livre de Toxinas</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <h2 class="section-title">Maquiagem Mineral</h2>
+        <div class="grid-produtos">
+
+            <!-- Produto 1 -->
+            <div class="card-produto">
+                <div class="imagem-wrapper">
+                    <div class="tags-container">
+                        <span class="tag">Mais Vendido</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?w=600&auto=format&fit=crop&q=80"
+                        alt="Base Fluida Satin" class="foto-produto">
+                </div>
+                <div class="info-produto">
+                    <span class="categoria-produto">Face</span>
+                    <h3 class="nome-produto">Base Fluida Acabamento Satin</h3>
+                    <div class="preco-container">
+                        <span class="preco-produto">R$ 89,90</span>
+                        <button class="btn-add"
+                            onclick="adicionarAoCarrinho('Base Fluida Acabamento Satin', 89.90, 'https://images.unsplash.com/photo-1625093742435-6fa192b6fb10?w=150&auto=format&fit=crop&q=80')">
+                            Adicionar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produto 2 -->
+            <div class="card-produto">
+                <div class="imagem-wrapper">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&auto=format&fit=crop&q=80"
+                        alt="Corretivo Creme Camuflagem" class="foto-produto">
+                </div>
+                <div class="info-produto">
+                    <span class="categoria-produto">Face</span>
+                    <h3 class="nome-produto">Corretivo Creme Camuflagem</h3>
+                    <div class="preco-container">
+                        <span class="preco-produto">R$ 42,00</span>
+                        <button class="btn-add"
+                            onclick="adicionarAoCarrinho('Corretivo Creme Camuflagem', 42.00, 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=150&auto=format&fit=crop&q=80')">
+                            Adicionar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produto 3 -->
+            <div class="card-produto">
+                <div class="imagem-wrapper">
+                    <img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?w=600&auto=format&fit=crop&q=80"
+                        alt="Iluminador Líquido Eco Pearl" class="foto-produto">
+                </div>
+                <div class="info-produto">
+                    <span class="categoria-produto">Face</span>
+                    <h3 class="nome-produto">Iluminador Líquido Eco Pearl</h3>
+                    <div class="preco-container">
+                        <span class="preco-produto">R$ 56,00</span>
+                        <button class="btn-add"
+                            onclick="adicionarAoCarrinho('Iluminador Líquido Eco Pearl', 56.00, 'https://images.unsplash.com/photo-1515688594390-b649af70d282?w=150&auto=format&fit=crop&q=80')">
+                            Adicionar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produto 4 -->
+            <div class="card-produto">
+                <div class="imagem-wrapper">
+                    <img src="https://images.unsplash.com/photo-1631214503951-37598db38fc1?w=600&auto=format&fit=crop&q=80"
+                        alt="Blush Mineral Quartzo Rosa" class="foto-produto">
+                </div>
+                <div class="info-produto">
+                    <span class="categoria-produto">Face</span>
+                    <h3 class="nome-produto">Blush Mineral Quartzo Rosa</h3>
+                    <div class="preco-container">
+                        <span class="preco-produto">R$ 38,90</span>
+                        <button class="btn-add"
+                            onclick="adicionarAoCarrinho('Blush Mineral Quartzo Rosa', 38.90, 'https://images.unsplash.com/photo-1631214503951-37598db38fc1?w=150&auto=format&fit=crop&q=80')">
+                            Adicionar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Fim Grid -->
+
+        <h2 class="section-title">Fragrâncias Exclusivas</h2>
+        <div class="grid-produtos">
+
+            <!-- Perfume 1 -->
+            <div class="card-produto">
+                <div class="imagem-wrapper">
+                    <div class="tags-container">
+                        <span class="tag">Lançamento</span>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600&auto=format&fit=crop&q=80"
+                        alt="Eau de Parfum Amélie" class="foto-produto">
+                </div>
+                <div class="info-produto">
+                    <span class="categoria-produto">Perfumaria</span>
+                    <h3 class="nome-produto">Eau de Parfum Amélie</h3>
+                    <div class="preco-container">
+                        <span class="preco-produto">R$ 149,00</span>
+                        <button class="btn-add"
+                            onclick="adicionarAoCarrinho('Eau de Parfum Amélie', 149.00, 'https://images.unsplash.com/photo-1541643600914-78b084683601?w=150&auto=format&fit=crop&q=80')">
+                            Adicionar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Body Splash -->
+            <div class="card-produto">
+                <div class="imagem-wrapper">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600&auto=format&fit=crop&q=80"
+                        alt="Body Splash Vanilla Sugar" class="foto-produto">
+                </div>
+                <div class="info-produto">
+                    <span class="categoria-produto">Fragrâncias Leves</span>
+                    <h3 class="nome-produto">Body Splash Vanilla Sugar</h3>
+                    <div class="preco-container">
+                        <span class="preco-produto">R$ 52,90</span>
+                        <button class="btn-add"
+                            onclick="adicionarAoCarrinho('Body Splash Vanilla Sugar', 52.90, 'https://images.unsplash.com/photo-1594035910387-fea47794261f?w=150&auto=format&fit=crop&q=80')">
+                            Adicionar
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div> <!-- Fim Grid -->
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">Pure Essence</div>
+        <p>&copy; 2026 Pure Essence Cosméticos. Design Premium.</p>
+    </footer>
+
+    <!-- Carrinho Lateral (Slide-out Cart) -->
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Seu Carrinho</h2>
+            <button class="close-cart" onclick="toggleCart()"><i class="ph ph-x"></i></button>
+        </div>
+
+        <div class="cart-items" id="cart-items-container">
+            <!-- Itens injetados via JS -->
+            <p class="cart-empty" id="cart-empty-msg">Seu carrinho está vazio.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">R$ 0,00</span>
+            </div>
+            <button class="btn-checkout" onclick="finalizarCompra()">Finalizar Compra</button>
+        </div>
+    </aside>
+
+    <!-- Container de Toasts -->
+    <div id="toast-container"></div>
+
+    <!-- Modal de Confirmação de Compra -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="fecharModal()"><i class="ph ph-x"></i></button>
+            <div class="modal-icon">
+                <i class="ph ph-check-circle"></i>
+            </div>
+            <h2>Pedido Confirmado!</h2>
+            <p>Obrigado por escolher a Pure Essence. Seu pedido no valor de <strong id="modal-total-price"></strong> foi
+                processado com sucesso. </p>
+            <button class="btn-primary" onclick="fecharModal()">Continuar Comprando</button>
+        </div>
+    </div>
+
+    <!-- Script de Lógica do Carrinho -->
+    <script src="script.js"></script>
+</body>
+
+</html>
